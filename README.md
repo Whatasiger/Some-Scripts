@@ -9,6 +9,8 @@
 
 脚本新增了在血药浓度曲线图中，可隐藏 CPA 曲线以及只显示个体化曲线的功能。
 
+---
+
 > [rdos-reader.user.js](https://github.com/Whatasiger/Some-Scripts/blob/main/rdos-reader.user.js)
 
 用于神经多样性测试网站 [Aspie Quiz](https://rdos.net/china/) 的中文界面。
